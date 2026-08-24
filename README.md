@@ -1,3 +1,4 @@
+
 # Day 15 - Notes Application
 
 ## Project Description
@@ -23,26 +24,35 @@ Users can switch between Light Mode and Dark Mode without refreshing the page. T
 - Session Storage
 - Git & GitHub
 
-## Git Branching
+## Git Workflow
 
-The Theme Switcher feature was developed using the dedicated feature branch:
+This repository follows standard Git branching and commit conventions used in professional development teams:
 
-`feature/theme-switcher`
+**Branch Naming**
+- `feature/<name>` — for new features (e.g. `feature/theme-switcher`)
+- `bugfix/<name>` — for bug fixes (e.g. `bugfix/theme-persistence`)
+- `docs/<name>` — for documentation updates (e.g. `docs/readme-update`)
 
-After testing and verification, the feature branch was merged into the `main` branch.
+**Commit Conventions**
+This project follows [Conventional Commits](https://www.conventionalcommits.org):
+- `feat:` — a new feature (e.g. `feat: add light/dark theme switcher`)
+- `fix:` — a bug fix (e.g. `fix: correct theme not persisting on reload`)
+- `docs:` — documentation changes (e.g. `docs: update project structure`)
+
+**Merge Process**
+- The Theme Switcher feature was developed on the dedicated `feature/theme-switcher` branch.
+- Changes were submitted via a pull request, reviewed, and tested before merging.
+- After verification, the feature branch was merged into the `main` branch, and any merge conflicts were resolved carefully to keep application functionality intact.
 
 ## Screenshots
 
 ### Light Mode
-
 ![Light Mode](screenshots/light-mode.png)
 
 ### Dark Mode
-
 ![Dark Mode](screenshots/dark-mode.png)
 
 ### Session Storage
-
 ![Session Storage](screenshots/session-storage.png)
 
 ## Project Structure
@@ -57,3 +67,4 @@ Day15-Notes-App/
     ├── light-mode.png
     ├── dark-mode.png
     └── session-storage.png
+```
